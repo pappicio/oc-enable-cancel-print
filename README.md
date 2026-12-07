@@ -21,19 +21,13 @@ The stock `opencreator_cancel` component is not modified.
 - OpenCreator, with the `_OC_START_CHECK` macro
 - Kalico with lock-free commands (`gcode.interrupt()`)
 
-## Install (SoC mode, on the printer)
+## Install
+
+SoC mode: run on the printer. Tunneled mode: run on the SBC, which needs `oc-plugin` there.
 
     oc-plugin install https://github.com/pappicio/oc-enable-cancel-print
 
 Remove: `oc-plugin remove oc-enable-cancel-print`
-
-## Install (tunneled mode, on the SBC, as your normal user)
-
-    git clone https://github.com/pappicio/oc-enable-cancel-print ~/oc-enable-cancel-print
-    sh ~/oc-enable-cancel-print/install_sbc.sh
-    sudo systemctl restart moonraker klipper
-
-Remove: `sh ~/oc-enable-cancel-print/uninstall_sbc.sh`, then restart again.
 
 Leftovers of the old manual installer (`oc_cancel_now`) are removed at install time.
 
