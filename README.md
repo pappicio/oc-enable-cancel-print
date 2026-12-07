@@ -23,9 +23,12 @@ The stock `opencreator_cancel` component is not modified.
 
 ## Install
 
-SoC mode: run on the printer. 
+- SoC mode: run on the printer. 
 
-Tunneled mode: run on the SBC, which needs `oc-plugin manager for SBC`: https://github.com/pappicio/oc-plugin-manager-for-SBC-
+
+- Tunneled mode: run on the SBC, which needs 
+
+`oc-plugin manager for SBC`: https://github.com/pappicio/oc-plugin-manager-for-SBC-
 
 then install plugin with:
 
